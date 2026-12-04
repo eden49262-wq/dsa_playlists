@@ -5,18 +5,12 @@ from singly_linked import SinglyLinkedPlaylist
 from doubly_linked import DoublyLinkedPlaylist
 from circular_singly_linked import CircularSinglyLinkedPlaylist
 
+songA = Song(1, "Tewedag", "Teddy Afro", "Etorica", 180)
+songB = Song(2, "skuar", "Aster Aweke", "Tizita", 140)
+songC = Song(3, "Betam new yemwedsh", "Dawit tsige", "wdua", 120)
 
-# Create the sample songs required by the assignment
-songA = Song(1, "A", "Artist A", "Album A", 180)
-songB = Song(2, "B", "Artist B", "Album B", 240)
-songC = Song(3, "C", "Artist C", "Album C", 200)
-
-
-# ==========================================
-# 1. SINGLY LINKED PLAYLIST
-# ==========================================
-
-print("\n========== SINGLY LINKED PLAYLIST ==========")
+# for singlly linked songs
+print(" \nsingly LINKED PLAYLIST ")
 
 singly = SinglyLinkedPlaylist()
 
@@ -27,46 +21,41 @@ singly.add_song(songC)
 print("\nPlaylist:")
 singly.display_playlist()
 
-print("Total duration:", singly.total_duration())
+print("Total time taken or duration:", singly.total_duration())
 
 print("\nForward navigation:")
 singly.next_song()
 singly.next_song()
-singly.next_song()  # Should report the end of the playlist
+singly.next_song()  
 
 print("\nCurrent song:")
 singly.current_song()
 
-
-# Demonstrate deletion and reversal
 singly_delete = SinglyLinkedPlaylist()
 
 singly_delete.add_song(songA)
 singly_delete.add_song(songB)
 singly_delete.add_song(songC)
 
-print("\nDeleting song B:")
-singly_delete.next_song()  # Select B
+print("\nDeleting or removing song B:")
+singly_delete.next_song() 
 singly_delete.remove_song(2)
 
-print("Current song after deletion:")
+print("Currently available song after deletion:")
 singly_delete.current_song()
 
-print("Total after deletion:", singly_delete.total_duration())
+print("Total songs after deletion:", singly_delete.total_duration())
 
 print("\nReversing playlist:")
 singly_delete.reverse_playlist()
 singly_delete.display_playlist()
 
-print("Current song after reversal:")
+print("Currently found song after reversal:")
 singly_delete.current_song()
 
+# 2. for dOUBLY LINKEd songs
 
-# ==========================================
-# 2. DOUBLY LINKED PLAYLIST
-# ==========================================
-
-print("\n========== DOUBLY LINKED PLAYLIST ==========")
+print("\n DOUBLY LINKED PLAYLIST ")
 
 doubly = DoublyLinkedPlaylist()
 
@@ -77,34 +66,31 @@ doubly.add_song(songC)
 print("\nPlaylist:")
 doubly.display_playlist()
 
-print("Total duration:", doubly.total_duration())
+print("Total time taken or duration:", doubly.total_duration())
 
 print("\nForward and backward navigation:")
-doubly.next_song()      # B
-doubly.next_song()      # C
-doubly.previous_song()  # Back to B
+doubly.next_song()     
+doubly.next_song()      
+doubly.previous_song()  
 
-print("\nDeleting song B:")
+print("\nDeleting or removing song B:")
 doubly.remove_song(2)
 
-print("Current song after deletion:")
+print("Currently available song after deletion:")
 doubly.current_song()
 
-print("Total after deletion:", doubly.total_duration())
+print("Total songs after deletion:", doubly.total_duration())
 
-print("\nReversing playlist:")
+print("\nReverse playlist:")
 doubly.reverse_playlist()
 doubly.display_playlist()
 
-print("Current song after reversal:")
+print("Currently found song after reversal:")
 doubly.current_song()
 
+# for CIRCULAR sINGLY LINKEd songd
 
-# ==========================================
-# 3. CIRCULAR SINGLY LINKED PLAYLIST
-# ==========================================
-
-print("\n========== CIRCULAR SINGLY LINKED PLAYLIST ==========")
+print("\nCIRCULAR SINGLY LINKED PLAYLIST ")
 
 circular = CircularSinglyLinkedPlaylist()
 
@@ -115,30 +101,30 @@ circular.add_song(songC)
 print("\nPlaylist:")
 circular.display_playlist()
 
-print("Total duration:", circular.total_duration())
+print("Total time taken or duration:", circular.total_duration())
 
 print("\nCircular navigation:")
-circular.next_song()  # B
-circular.next_song()  # C
-circular.next_song()  # Wraps back to A
-circular.next_song()  # B
+circular.next_song()  
+circular.next_song()  
+circular.next_song()  
+circular.next_song()  
 
-print("\nDeleting song B:")
+print("\nDeleting or removing song B:")
 circular.remove_song(2)
 
-print("Current song after deletion:")
+print("Currently available song after deletion:")
 circular.current_song()
 
-print("Total after deletion:", circular.total_duration())
+print("Total time taken or duration after deletion:", circular.total_duration())
 
 print("\nReversing playlist:")
 circular.reverse_playlist()
 circular.display_playlist()
 
-print("Current song after reversal:")
+print("Currently found song after reversal:")
 circular.current_song()
 
-print("Tail points to head:", circular.tail.next == circular.head)
+print("Tail points to head which means reversed:", circular.tail.next == circular.head)
 
 
-print("\n========== DEMONSTRATION FINISHED ==========")
+print("\ntest  Finished")
