@@ -5,11 +5,11 @@ class Song():
         if song_id is None or song_id == "":
             raise ValueError("Song ID is needed")
         if not isinstance(artist, str) or not artist.strip():
-            raise ValueError("Artist is needed")
+            raise ValueError("Artist name is needed")
         if not isinstance(album, str) or not album.strip():
-            raise ValueError("Album is needed")
+            raise ValueError("Album nameis needed")
         if duration is None:
-            raise ValueError("Duration is needed")
+            raise ValueError("Duration or time takenis needed")
         
         if type(duration) is not int or duration <= 0:
             raise ValueError("Duration has to be a positive integer")
