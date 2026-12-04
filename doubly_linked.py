@@ -9,7 +9,7 @@ class DoublyLinkedPlaylist:
         current = self.head
         while current is not None:
             if current.data.song_id == song.song_id:
-                raise ValueError("Duplicate song ID")
+                raise ValueError("Duplicate song ID is not allowed here cuz u already have this song")
             current = current.next
         new_node = Node(song)
         if self.head is None:
