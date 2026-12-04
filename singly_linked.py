@@ -9,7 +9,7 @@ class SinglyLinkedPlaylist:
         current = self.head
         while current is not None:
             if current.data.song_id == song.song_id:
-                raise ValueError("Duplicate song ID is not allowed")
+                raise ValueError("Duplicate song ID is not allowed cuz you already have this song")
             current = current.next
         new_node = Node(song)
         if self.head is None:
@@ -90,7 +90,7 @@ class SinglyLinkedPlaylist:
         current = self.head
         while current is not None:
             if current.data.song_id == song.song_id:
-                raise ValueError("Duplicate song ID is not allowed")
+                raise ValueError("Duplicate song ID is not allowed cuz you already have this song")
             current = current.next
 
         new_node = Node(song)
