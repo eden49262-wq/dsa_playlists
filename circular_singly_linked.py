@@ -12,7 +12,7 @@ class CircularSinglyLinkedPlaylist:
         if current is not None:
             while True:
                 if current.data.song_id == song.song_id:
-                    raise ValueError("Duplicate song ID")
+                    raise ValueError("u already hAVE THIS SONG IN Your playlist")
 
                 current = current.next
 
@@ -35,7 +35,7 @@ class CircularSinglyLinkedPlaylist:
         self.size += 1
     def display_playlist(self):
         if self.head is None:
-            print("Playlist is empty")
+            print("Playlist is empty no song is here")
             return
 
         current = self.head
@@ -49,20 +49,20 @@ class CircularSinglyLinkedPlaylist:
                 break
     def next_song(self):
         if self.current is None:
-            print("Playlist is empty")
+            print("Playlist is empty no song is here")
 
         else:
             self.current = self.current.next
             print("Now playing:", self.current.data.title)
     def current_song(self):
         if self.current is None:
-            print("Playlist is empty")
+            print("Playlist is empty no song is here")
         else:
             print("Current song:", self.current.data.title)
             print("Artist:", self.current.data.artist)
     def search_song(self, title):
         if self.head is None:
-            print("Playlist is empty")
+            print("Playlist is empty no song is here")
             return
 
         current = self.head
@@ -80,7 +80,7 @@ class CircularSinglyLinkedPlaylist:
         print("Sorry, the song is not found")
     def remove_song(self, song_id):
         if self.head is None:
-            print("Playlist is empty")
+            print("Playlist is empty no song is here")
             return
 
         current = self.head
