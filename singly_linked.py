@@ -9,7 +9,7 @@ class SinglyLinkedPlaylist:
         current = self.head
         while current is not None:
             if current.data.song_id == song.song_id:
-                raise ValueError("Duplicate song ID")
+                raise ValueError("Duplicate song ID is not allowed")
             current = current.next
         new_node = Node(song)
         if self.head is None:
@@ -27,17 +27,17 @@ class SinglyLinkedPlaylist:
             current = current.next
     def next_song(self):
         if self.current is None:
-            print("No song is here ")
+            print("No song is here cuz your playlist is empty")
 
         elif self.current.next is None:
-            print("this is the last song")
+            print("this is the last song in this playlist")
 
         else:
             self.current = self.current.next
             print("Now playing:", self.current.data.title)
     def current_song(self):
         if self.current is None:
-            print("playlist is empty")
+            print("no song is here cuz your playlist is empty")
         else:
             print("Current song:", self.current.data.title)
             print("Artist:", self.current.data.artist)
@@ -76,7 +76,7 @@ class SinglyLinkedPlaylist:
                         self.current = pre
                 current.next = None
                 self.size -= 1
-                print("Song removed successfully")
+                print("Song is removed succesfully")
                 return
 
             pre = current
@@ -90,7 +90,7 @@ class SinglyLinkedPlaylist:
         current = self.head
         while current is not None:
             if current.data.song_id == song.song_id:
-                raise ValueError("Duplicate song ID")
+                raise ValueError("Duplicate song ID is not allowed")
             current = current.next
 
         new_node = Node(song)
@@ -123,7 +123,7 @@ class SinglyLinkedPlaylist:
             total += current.data.duration
             current = current.next
 
-        print("Total time taken:", total, "seconds")
+        print("Total time taken or duration:", total, "seconds")
         return total
     def reverse_playlist(self):
         if self.head is None or self.head.next is None:
@@ -139,7 +139,7 @@ class SinglyLinkedPlaylist:
             current.next = previous
             previous = current
             current = next_node
-
+ 
         self.head = previous
         print("Playlist is reversed ")
 
